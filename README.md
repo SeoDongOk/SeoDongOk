@@ -1,7 +1,6 @@
 ### Hi, I'm Albert Seo (Seo DongOk / 徐 東沃) 👋
 
-Backend engineer in Seoul, moving to Japan in 2027.
-ソウル在住のバックエンドエンジニアです。2027年に日本へ移住予定です。
+Backend engineer in Seoul, building ad-tech and coupon commerce backends.
 
 - **Now:** backend for ad-tech (offerwall, ad delivery) and B2B coupon commerce — NestJS, TypeScript, Prisma, MySQL, Redis, AWS
 - **Before:** full-stack mobile game development (Godot, Express.js, PostgreSQL / Supabase), React Native crypto wallet
